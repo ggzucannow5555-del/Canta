@@ -1,0 +1,2 @@
+# Canta
+A discord bot
